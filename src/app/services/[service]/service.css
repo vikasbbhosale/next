@@ -1,0 +1,12 @@
+.main-service{
+    height: 100vh;
+    width: 100%;
+}
+.main-service h1{
+    text-align: center;
+    margin-top: 20px;
+}
+.main-service p{
+    text-align: center;
+    margin-top: 10px;
+}

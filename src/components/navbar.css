@@ -1,0 +1,144 @@
+    
+       
+
+
+        .navbar-container.light {
+         
+  background: #ffffff;
+  color: #000000;
+}
+
+.navbar-container.dark {
+  
+  background: #000000;
+  color: #ffffff;
+}
+
+.theme-toggle {
+  background-color: #333;
+display: flex;
+  align-items: center;
+  justify-content: center;
+   width: 70px;
+   height: 35px;
+   font-size: 17px;
+  margin-left: 1rem;
+  padding: 0.5rem 1rem;
+  background: transparent;
+  border: 2px solid #5df7ec;
+  border-radius: 50px;
+  cursor: pointer;
+  color: inherit;
+ 
+  
+  
+}
+
+
+.main-nav{
+  height: 100px;
+   display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 0 20px;
+          border-bottom: 2px solid #01f94b;
+           /* background-color: rgb(230, 226, 226);  */
+          gap: 40px;
+         
+
+}
+.nav-links{
+    display: flex;
+  gap: 70px;
+}
+
+.links{
+  width: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: blue;
+  background-color: aqua;
+  padding: 10px;
+  border-radius: 5px;
+  
+}
+.navbar-container{
+  height: 100vh;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+  
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.navbar-content {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+}
+
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+.bar {
+  width: 100%;
+  height: 4px;
+  background: #333;
+  margin: 4px 0;
+  border-radius: 2px;
+  transition: 0.3s;
+}
+
+
+
+
+@media (max-width: 840px) {
+  .hamburger {
+    display: flex;
+  }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100px;
+    left: 10px;
+    width: 30%;
+    flex-direction: column;
+    background: #fff;
+    padding: 1rem 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    z-index: 1000;
+    align-items: center;
+   
+  }
+  .nav-links.open {
+    display: flex;
+  }
+}
